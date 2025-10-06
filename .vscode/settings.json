@@ -1,0 +1,10 @@
+{
+  "github.copilot.enable": {
+    "*": false
+  },
+
+  "editor.inlineSuggest.enabled": false,
+  "[prisma]": {
+    "editor.formatOnSave":true
+  }
+}
